@@ -1,0 +1,11 @@
+services:
+  nps-chatbot:
+    build:
+      context: .
+    image: nps-chatbot:latest
+    container_name: nps-chatbot
+    env_file:
+      - .env
+    ports:
+      - "8501:8501"
+    restart: unless-stopped

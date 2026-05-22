@@ -1,0 +1,14 @@
+.git/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.env
+*.log
+Ekran görüntüsü *.png
+
+Dockerfile
+docker-compose.yml
